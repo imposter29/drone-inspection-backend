@@ -1,0 +1,4 @@
+# boto3 is already provided by the AWS Lambda Python runtime, so it does NOT
+# need to be packaged with the deployment. It is listed here only for local
+# development, linting, and reference.
+boto3>=1.34.0
